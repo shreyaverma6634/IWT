@@ -1,0 +1,151 @@
+/*Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.*/
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile Webpage</title>
+
+    <style>
+
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: black;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            width: 60%;
+            margin: 20px auto;
+            padding: 25px;
+            border: 2px solid gray;
+            border-radius: 10px;
+        }
+
+        /* ID Selector */
+        #name {
+            color: purple;
+            font-size: 28px;
+            text-align: center;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid green;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        /* Specificity Demonstration */
+        p {
+            color: blue;
+        }
+
+        .info {
+            color: green;
+        }
+
+        #special {
+            color: red;
+        }
+
+        /* Attribute Selector */
+        a[target="_blank"] {
+            color: orange;
+            font-weight: bold;
+        }
+
+        /* Class Selector */
+        .skills {
+            background-color: #e6f2ff;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div class="profile">
+
+        <h2 id="name">Shreya Verma</h2>
+
+        <h3>Personal Information</h3>
+
+        <p class="info">Course: B.Tech Computer Science</p>
+
+        <p>University: Chitkara University</p>
+
+        <p>Semester: First Semester</p>
+
+        <p>Section: G11</p>
+
+        <h3>About Me</h3>
+
+        <p>
+            I am a computer science student interested in
+            programming, web development and technology.
+        </p>
+
+        <h3>Skills</h3>
+
+        <div class="skills">
+            <ul>
+                <li>C Programming</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Web Development</li>
+            </ul>
+        </div>
+
+        <h3>Contact Information</h3>
+
+        <p>Email Address:</p>
+
+        <input type="email" placeholder="Enter your email">
+
+        <h3>Specificity Example</h3>
+
+        <p id="special" class="info">
+            This paragraph demonstrates CSS specificity.
+        </p>
+
+        <h3>University Website</h3>
+
+        <a href="https://www.chitkara.edu.in/" target="_blank">
+            Visit Chitkara University
+        </a>
+
+    </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
