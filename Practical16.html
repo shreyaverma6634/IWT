@@ -1,0 +1,196 @@
+/*A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.*/
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes and Elements</title>
+
+    <style>
+
+        /* General Styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Heading */
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        /* Pseudo-element ::before */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element ::after */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Container */
+        .container {
+            background-color: white;
+            width: 70%;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px gray;
+        }
+
+        /* Pseudo-class :hover */
+        button:hover {
+            background-color: darkgreen;
+            color: white;
+        }
+
+        button {
+            background-color: lightgreen;
+            color: black;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Pseudo-class :focus */
+        input:focus {
+            border: 2px solid blue;
+            outline: none;
+            background-color: #e6f2ff;
+        }
+
+        input {
+            padding: 10px;
+            border: 1px solid gray;
+        }
+
+        /* Pseudo-class :first-child */
+        li:first-child {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Pseudo-class :last-child */
+        li:last-child {
+            color: green;
+        }
+
+        /* Pseudo-class :nth-child */
+        li:nth-child(2) {
+            color: blue;
+        }
+
+        /* Pseudo-element ::before */
+        .features li::before {
+            content: "✓ ";
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element ::after */
+        .features li::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Pseudo-class :active */
+        button:active {
+            background-color: red;
+        }
+
+        /* Pseudo-class :visited */
+        a:visited {
+            color: purple;
+        }
+
+        /* Pseudo-class :link */
+        a:link {
+            color: blue;
+        }
+
+        /* Pseudo-element ::first-letter */
+        .description::first-letter {
+            color: red;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element ::first-line */
+        .description::first-line {
+            font-weight: bold;
+        }
+
+        /* Pseudo-element ::selection */
+        p::selection {
+            background-color: yellow;
+            color: black;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Webpage</h1>
+
+    <div class="container">
+
+        <h2>About CSS Pseudo-Classes</h2>
+
+        <p>
+            CSS pseudo-classes are used to define the special
+            state of an HTML element.
+        </p>
+
+        <h3>My Features</h3>
+
+        <ul class="features">
+            <li>Easy to Learn</li>
+            <li>Simple Design</li>
+            <li>Responsive Layout</li>
+        </ul>
+
+        <h3>Enter Your Name</h3>
+
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+        <button>Click Me</button>
+
+        <h3>Useful Website</h3>
+
+        <a href="https://www.google.com">Visit Google</a>
+
+        <h3>Description</h3>
+
+        <p class="description">
+            CSS makes webpages attractive and interactive.
+            Pseudo-classes and pseudo-elements help
+            developers style elements without adding
+            extra HTML elements.
+        </p>
+
+    </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
