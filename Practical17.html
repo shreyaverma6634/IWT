@@ -1,0 +1,276 @@
+/*Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.*/
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation Website</title>
+
+    <style>
+
+        /* General Styling */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        /* Header */
+        header {
+            background-color: darkblue;
+            color: white;
+            padding: 30px;
+            animation: slideDown 1.5s ease;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #333;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            transition: color 0.5s;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* Main Container */
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 40px;
+        }
+
+        /* Cards */
+        .card {
+            width: 250px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px gray;
+
+            /* Transition */
+            transition: transform 0.5s, box-shadow 0.5s;
+
+            /* Animation */
+            animation: fadeIn 2s ease;
+        }
+
+        /* Transform on Hover */
+        .card:hover {
+            transform: translateY(-15px) scale(1.05);
+            box-shadow: 0 8px 20px gray;
+        }
+
+        /* Image */
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+
+            /* Transition */
+            transition: transform 0.5s;
+        }
+
+        .card img:hover {
+            transform: scale(1.1) rotate(3deg);
+        }
+
+        .card h2 {
+            color: darkblue;
+            margin: 15px 0;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        /* Button */
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            cursor: pointer;
+
+            /* Transition */
+            transition: background-color 0.4s,
+                        transform 0.4s;
+        }
+
+        button:hover {
+            background-color: orange;
+            transform: scale(1.1);
+        }
+
+        /* Keyframe Animation */
+        .animated-text {
+            color: darkred;
+            font-size: 25px;
+            margin-top: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        /* Keyframe: Slide Down */
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Keyframe: Fade In */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* Keyframe: Bounce */
+        @keyframes bounce {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Creative Animation Website</h1>
+        <p>Explore CSS Transforms, Transitions and Animations</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <h2 class="animated-text">Welcome to Our Website!</h2>
+
+    <!-- Cards Section -->
+    <div class="container">
+
+        <!-- Card 1 -->
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500"
+                 alt="Laptop">
+
+            <h2>Technology</h2>
+
+            <p>
+                Discover the latest technology
+                and digital innovations.
+            </p>
+
+            <button>Explore</button>
+
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=500"
+                 alt="Workspace">
+
+            <h2>Creativity</h2>
+
+            <p>
+                Bring your creative ideas
+                to life with modern designs.
+            </p>
+
+            <button>Explore</button>
+
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500"
+                 alt="Teamwork">
+
+            <h2>Innovation</h2>
+
+            <p>
+                Learn new skills and
+                explore innovative solutions.
+            </p>
+
+            <button>Explore</button>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Creative Website | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+Output Screenshot-:  
