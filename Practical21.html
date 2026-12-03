@@ -1,0 +1,302 @@
+/*A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.*/
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Event Website</title>
+
+    <!-- Performance optimization -->
+    <meta name="description" content="College annual fest, events and activities">
+
+    <!-- Preconnect for faster image loading -->
+    <link rel="preconnect" href="https://images.unsplash.com">
+
+    <style>
+        /* Reset CSS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: #172554;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        header h1 {
+            font-size: 25px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #facc15;
+        }
+
+        /* Hero section */
+        .hero {
+            min-height: 350px;
+            background: linear-gradient(
+                rgba(0, 0, 0, 0.6),
+                rgba(0, 0, 0, 0.6)
+            ),
+            url("https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1400")
+            center/cover no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .hero h2 {
+            font-size: clamp(28px, 5vw, 48px);
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #facc15;
+            color: #172554;
+            padding: 10px 22px;
+            margin-top: 18px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Main content */
+        .container {
+            width: min(1100px, 90%);
+            margin: 40px auto;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #172554;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        /* Event cards */
+        .events {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            display: block;
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 18px;
+        }
+
+        .card-content h3 {
+            color: #172554;
+            margin-bottom: 8px;
+        }
+
+        /* About section */
+        .about {
+            background: white;
+            padding: 25px;
+            margin-top: 40px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Tablet screen */
+        @media (max-width: 900px) {
+            .events {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Mobile screen */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .events {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                min-height: 280px;
+            }
+
+            .section-title {
+                font-size: 24px;
+            }
+        }
+
+        /* Reduced motion accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: 0.01ms !important;
+                animation-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Campus Fest 2026</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero section -->
+    <section class="hero" id="home">
+        <div>
+            <h2>Welcome to Chitkara Campus Fest!</h2>
+            <p>Celebrate creativity, talent and technology.</p>
+            <a href="#events" class="btn">Explore Events</a>
+        </div>
+    </section>
+
+    <!-- Events section -->
+    <main class="container" id="events">
+
+        <h2 class="section-title">Our Events</h2>
+
+        <div class="events">
+
+            <article class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=600"
+                    alt="Live music performance"
+                    loading="lazy"
+                    decoding="async">
+                <div class="card-content">
+                    <h3>Music Festival</h3>
+                    <p>Enjoy live music performances by talented students.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600"
+                    alt="College conference event"
+                    loading="lazy"
+                    decoding="async">
+                <div class="card-content">
+                    <h3>Tech Conference</h3>
+                    <p>Explore new technologies and innovative ideas.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600"
+                    alt="Students participating in college activities"
+                    loading="lazy"
+                    decoding="async">
+                <div class="card-content">
+                    <h3>Cultural Event</h3>
+                    <p>Celebrate culture through dance, art and performances.</p>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- About section -->
+        <section class="about" id="about">
+            <h2>About Chitkara Campus Fest</h2>
+            <p>
+                Chitkara Campus Fest is an annual college celebration where
+                students participate in cultural, technical and
+                creative activities.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>Contact: ChitkaraEvents.edu.in</p>
+        <p>&copy; 2026 Campus Fest. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
