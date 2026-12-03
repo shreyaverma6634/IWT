@@ -1,0 +1,277 @@
+/*A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.*/
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Body Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+            font-size: 1rem;
+        }
+
+        /* Header */
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 2vh 2vw;
+        }
+
+        header h1 {
+            font-size: 3vw;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 1vh;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            background-color: #222;
+            padding: 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            margin: 3vh auto;
+            display: flex;
+            gap: 2rem;
+        }
+
+        /* Main News Section */
+        .news-section {
+            width: 70%;
+        }
+
+        .news-section h2 {
+            color: darkblue;
+            margin-bottom: 1rem;
+        }
+
+        /* News Cards */
+        .news-card {
+            background-color: white;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 2px 5px gray;
+        }
+
+        .news-card h3 {
+            color: darkred;
+            font-size: 1.4rem;
+            margin-bottom: 0.7rem;
+        }
+
+        .news-card p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 30%;
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            height: fit-content;
+        }
+
+        .sidebar h2 {
+            color: darkblue;
+            margin-bottom: 1rem;
+        }
+
+        .sidebar ul {
+            padding-left: 1.2rem;
+            line-height: 2;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+            font-size: 1rem;
+        }
+
+        /* Tablet Breakpoint */
+        @media (max-width: 768px) {
+
+            header h1 {
+                font-size: 5vw;
+            }
+
+            .container {
+                width: 95%;
+                flex-direction: column;
+            }
+
+            .news-section {
+                width: 100%;
+            }
+
+            .sidebar {
+                width: 100%;
+            }
+
+            nav {
+                gap: 1rem;
+            }
+        }
+
+        /* Mobile Breakpoint */
+        @media (max-width: 480px) {
+
+            header h1 {
+                font-size: 7vw;
+            }
+
+            header p {
+                font-size: 0.9rem;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 0.8rem;
+            }
+
+            .container {
+                width: 92%;
+                margin: 2vh auto;
+            }
+
+            .news-card {
+                padding: 1rem;
+            }
+
+            .news-card h3 {
+                font-size: 1.1rem;
+            }
+
+            .news-card p {
+                font-size: 0.9rem;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>DAILY NEWS</h1>
+        <p>Your Trusted Source for Latest News</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Politics</a>
+        <a href="#">Technology</a>
+        <a href="#">Sports</a>
+        <a href="#">Entertainment</a>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- News Section -->
+        <div class="news-section">
+
+            <h2>Latest News</h2>
+
+            <div class="news-card">
+                <h3>Technology is Changing the World</h3>
+                <p>
+                    Technology is transforming education,
+                    communication and businesses.
+                    New innovations are making everyday
+                    life easier and faster.
+                </p>
+            </div>
+
+            <div class="news-card">
+                <h3>India's Sports Achievements</h3>
+                <p>
+                    Indian athletes continue to achieve
+                    success in international sports
+                    competitions and bring pride to the country.
+                </p>
+            </div>
+
+            <div class="news-card">
+                <h3>Education and Digital Learning</h3>
+                <p>
+                    Digital learning platforms are helping
+                    students access educational resources
+                    from anywhere and improve their skills.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <h2>Trending News</h2>
+
+            <ul>
+                <li>Latest Technology Updates</li>
+                <li>Cricket News</li>
+                <li>Education Updates</li>
+                <li>Business News</li>
+                <li>Entertainment News</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Daily News Portal | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+Output screenshot-:
