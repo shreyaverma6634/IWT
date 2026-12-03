@@ -1,0 +1,115 @@
+/*Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling*/
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styling Demonstration</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Element Selector */
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        /* Element Selector */
+        h1 {
+            color: darkblue;
+            text-align: center;
+            font-size: 32px;
+        }
+
+        /* Class Selector */
+        .container {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+            border: 2px solid black;
+        }
+
+        /* ID Selector */
+        #heading {
+            color: purple;
+            text-decoration: underline;
+        }
+
+        /* Group Selector */
+        h2, h3 {
+            color: green;
+        }
+
+        /* Descendant Selector */
+        .container p {
+            line-height: 1.6;
+            font-size: 18px;
+        }
+
+        /* Class Selector */
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Element Selector */
+        ul {
+            font-size: 18px;
+        }
+    </style>
+
+    <!-- External CSS (normally saved in style.css) -->
+    <!-- <link rel="stylesheet" href="style.css"> -->
+
+</head>
+
+<body>
+
+    <h1>Welcome to CSS Styling</h1>
+
+    <div class="container">
+
+        <h2 id="heading">Introduction to CSS</h2>
+
+        <p>
+            CSS stands for
+            <span class="highlight">Cascading Style Sheets</span>.
+            It is used to style and design HTML webpages.
+        </p>
+
+        <h3>Types of CSS</h3>
+
+        <ul>
+            <li>Inline CSS</li>
+            <li>Internal CSS</li>
+            <li>External CSS</li>
+        </ul>
+
+        <!-- Inline CSS -->
+        <p style="color: blue; font-size: 20px; font-style: italic;">
+            This paragraph is styled using Inline CSS.
+        </p>
+
+        <h3>CSS Properties</h3>
+
+        <p>
+            CSS provides different properties such as color,
+            background-color, font-size, text-align,
+            font-weight and text-decoration.
+        </p>
+
+        <!-- Inline CSS -->
+        <button style="background-color: darkblue;
+                       color: white;
+                       padding: 10px 20px;
+                       border: none;
+                       font-size: 16px;">
+            Click Me
+        </button>
+
+    </div>
+
+</body>
+</html> 
